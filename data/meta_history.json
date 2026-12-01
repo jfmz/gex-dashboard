@@ -781,54 +781,54 @@
  },
  {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T15:43:54+00:00",
-  "spot": 629.08,
+  "generated_at": "2026-12-01T03:22:19+00:00",
+  "spot": 631.67,
   "views": {
    "all": {
     "call_wall": 700.0,
     "put_wall": 600.0,
-    "vol_trigger": 580.44,
-    "vol_trigger_ex_next_expiry": 576.09,
+    "vol_trigger": 577.11,
+    "vol_trigger_ex_next_expiry": 575.49,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 600.0,
-    "net_gex": 539556851.0,
-    "gamma_throttle": 0.86
+    "net_gex": 550683720.0,
+    "gamma_throttle": 0.87
    },
    "90": {
     "call_wall": 700.0,
     "put_wall": 600.0,
-    "vol_trigger": 588.53,
-    "vol_trigger_ex_next_expiry": 584.24,
+    "vol_trigger": 584.91,
+    "vol_trigger_ex_next_expiry": 583.26,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 600.0,
-    "net_gex": 436360623.0,
-    "gamma_throttle": 0.69
+    "net_gex": 444823591.0,
+    "gamma_throttle": 0.7
    },
    "30": {
     "call_wall": 650.0,
     "put_wall": 600.0,
-    "vol_trigger": 605.86,
-    "vol_trigger_ex_next_expiry": 602.0,
+    "vol_trigger": 602.13,
+    "vol_trigger_ex_next_expiry": 600.9,
     "max_abs_gex_strike": 650.0,
     "call_wall_any_strike": 650.0,
-    "put_wall_any_strike": 630.0,
-    "net_gex": 200923272.0,
-    "gamma_throttle": 0.32
+    "put_wall_any_strike": 600.0,
+    "net_gex": 196527640.0,
+    "gamma_throttle": 0.31
    },
    "7": {
-    "call_wall": 630.0,
-    "put_wall": 625.0,
-    "vol_trigger": 611.92,
-    "vol_trigger_ex_next_expiry": 602.47,
-    "max_abs_gex_strike": 640.0,
-    "call_wall_any_strike": 630.0,
-    "put_wall_any_strike": 630.0,
-    "net_gex": 87025768.0,
-    "gamma_throttle": 0.14
+    "call_wall": 650.0,
+    "put_wall": 600.0,
+    "vol_trigger": 602.9,
+    "vol_trigger_ex_next_expiry": 598.79,
+    "max_abs_gex_strike": 650.0,
+    "call_wall_any_strike": 650.0,
+    "put_wall_any_strike": 600.0,
+    "net_gex": 68737223.0,
+    "gamma_throttle": 0.11
    }
   },
-  "rvol_10d": 49.6
+  "rvol_10d": 49.61
  }
 ]
