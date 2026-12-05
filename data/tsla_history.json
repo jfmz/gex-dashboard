@@ -937,54 +937,54 @@
  },
  {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:17:44+00:00",
-  "spot": 411.15,
+  "generated_at": "2026-12-05T02:58:30+00:00",
+  "spot": 405.49,
   "views": {
    "all": {
     "call_wall": 440.0,
     "put_wall": 400.0,
-    "vol_trigger": 369.22,
-    "vol_trigger_ex_next_expiry": 365.11,
+    "vol_trigger": 369.44,
+    "vol_trigger_ex_next_expiry": 365.3,
     "max_abs_gex_strike": 440.0,
-    "call_wall_any_strike": 440.0,
+    "call_wall_any_strike": 400.0,
     "put_wall_any_strike": 400.0,
-    "net_gex": 468133666.0,
-    "gamma_throttle": 1.14
+    "net_gex": 383108297.0,
+    "gamma_throttle": 0.94
    },
    "90": {
     "call_wall": 440.0,
     "put_wall": 400.0,
-    "vol_trigger": 378.89,
-    "vol_trigger_ex_next_expiry": 373.56,
+    "vol_trigger": 379.16,
+    "vol_trigger_ex_next_expiry": 373.76,
     "max_abs_gex_strike": 440.0,
     "call_wall_any_strike": 440.0,
     "put_wall_any_strike": 400.0,
-    "net_gex": 330316295.0,
-    "gamma_throttle": 0.8
+    "net_gex": 256124228.0,
+    "gamma_throttle": 0.63
    },
    "30": {
     "call_wall": 440.0,
     "put_wall": 400.0,
-    "vol_trigger": 392.69,
-    "vol_trigger_ex_next_expiry": 386.4,
+    "vol_trigger": 392.92,
+    "vol_trigger_ex_next_expiry": 386.61,
     "max_abs_gex_strike": 440.0,
     "call_wall_any_strike": 440.0,
     "put_wall_any_strike": 400.0,
-    "net_gex": 160252940.0,
-    "gamma_throttle": 0.39
+    "net_gex": 102181195.0,
+    "gamma_throttle": 0.25
    },
    "7": {
     "call_wall": 420.0,
-    "put_wall": 410.0,
-    "vol_trigger": 403.24,
-    "vol_trigger_ex_next_expiry": 393.31,
+    "put_wall": 400.0,
+    "vol_trigger": 403.47,
+    "vol_trigger_ex_next_expiry": 393.63,
     "max_abs_gex_strike": 430.0,
     "call_wall_any_strike": 420.0,
-    "put_wall_any_strike": 415.0,
-    "net_gex": 38896615.0,
-    "gamma_throttle": 0.09
+    "put_wall_any_strike": 400.0,
+    "net_gex": 6724758.0,
+    "gamma_throttle": 0.02
    }
   },
-  "rvol_10d": 69.03
+  "rvol_10d": 71.56
  }
 ]
