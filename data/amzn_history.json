@@ -1301,54 +1301,54 @@
  },
  {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:13:11+00:00",
-  "spot": 250.0,
+  "generated_at": "2026-12-16T21:28:37+00:00",
+  "spot": 250.3,
   "views": {
    "all": {
-    "call_wall": 250.0,
+    "call_wall": 260.0,
     "put_wall": 250.0,
-    "vol_trigger": 242.54,
-    "vol_trigger_ex_next_expiry": 241.63,
+    "vol_trigger": 242.25,
+    "vol_trigger_ex_next_expiry": 235.21,
     "max_abs_gex_strike": 275.0,
     "call_wall_any_strike": 250.0,
     "put_wall_any_strike": 250.0,
-    "net_gex": 260254180.0,
-    "gamma_throttle": 1.04
+    "net_gex": 291411009.0,
+    "gamma_throttle": 1.16
    },
    "90": {
-    "call_wall": 250.0,
+    "call_wall": 260.0,
     "put_wall": 250.0,
-    "vol_trigger": 243.4,
-    "vol_trigger_ex_next_expiry": 242.42,
+    "vol_trigger": 242.99,
+    "vol_trigger_ex_next_expiry": 235.15,
     "max_abs_gex_strike": 275.0,
     "call_wall_any_strike": 250.0,
     "put_wall_any_strike": 250.0,
-    "net_gex": 215423568.0,
-    "gamma_throttle": 0.86
+    "net_gex": 245727913.0,
+    "gamma_throttle": 0.98
    },
    "30": {
-    "call_wall": 250.0,
+    "call_wall": 260.0,
     "put_wall": 250.0,
-    "vol_trigger": 244.85,
-    "vol_trigger_ex_next_expiry": 243.92,
+    "vol_trigger": 244.27,
+    "vol_trigger_ex_next_expiry": 237.64,
     "max_abs_gex_strike": 260.0,
     "call_wall_any_strike": 250.0,
     "put_wall_any_strike": 250.0,
-    "net_gex": 163655038.0,
-    "gamma_throttle": 0.65
+    "net_gex": 194723258.0,
+    "gamma_throttle": 0.78
    },
    "7": {
-    "call_wall": 250.0,
+    "call_wall": 260.0,
     "put_wall": 250.0,
-    "vol_trigger": 248.53,
-    "vol_trigger_ex_next_expiry": 247.72,
+    "vol_trigger": 247.79,
+    "vol_trigger_ex_next_expiry": 249.55,
     "max_abs_gex_strike": 260.0,
     "call_wall_any_strike": 250.0,
     "put_wall_any_strike": 250.0,
-    "net_gex": 33404344.0,
-    "gamma_throttle": 0.13
+    "net_gex": 53403647.0,
+    "gamma_throttle": 0.21
    }
   },
-  "rvol_10d": 26.8
+  "rvol_10d": 26.63
  }
 ]
