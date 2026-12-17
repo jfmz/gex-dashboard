@@ -1301,54 +1301,54 @@
  },
  {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:28:32+00:00",
-  "spot": 363.25,
+  "generated_at": "2026-12-17T01:52:50+00:00",
+  "spot": 365.5,
   "views": {
    "all": {
     "call_wall": 400.0,
     "put_wall": 350.0,
-    "vol_trigger": 351.09,
-    "vol_trigger_ex_next_expiry": 345.39,
+    "vol_trigger": 351.26,
+    "vol_trigger_ex_next_expiry": 345.55,
     "max_abs_gex_strike": 400.0,
     "call_wall_any_strike": 400.0,
     "put_wall_any_strike": 350.0,
-    "net_gex": 187510869.0,
-    "gamma_throttle": 0.52
+    "net_gex": 230185030.0,
+    "gamma_throttle": 0.63
    },
    "90": {
     "call_wall": 400.0,
     "put_wall": 350.0,
-    "vol_trigger": 353.03,
-    "vol_trigger_ex_next_expiry": 348.77,
+    "vol_trigger": 353.18,
+    "vol_trigger_ex_next_expiry": 348.94,
     "max_abs_gex_strike": 400.0,
     "call_wall_any_strike": 400.0,
     "put_wall_any_strike": 350.0,
-    "net_gex": 138121310.0,
-    "gamma_throttle": 0.38
+    "net_gex": 176594458.0,
+    "gamma_throttle": 0.48
    },
    "30": {
     "call_wall": 380.0,
     "put_wall": 350.0,
-    "vol_trigger": 354.85,
-    "vol_trigger_ex_next_expiry": 353.22,
+    "vol_trigger": 354.99,
+    "vol_trigger_ex_next_expiry": 353.38,
     "max_abs_gex_strike": 400.0,
-    "call_wall_any_strike": 360.0,
+    "call_wall_any_strike": 380.0,
     "put_wall_any_strike": 350.0,
-    "net_gex": 102466601.0,
-    "gamma_throttle": 0.28
+    "net_gex": 138909130.0,
+    "gamma_throttle": 0.38
    },
    "7": {
     "call_wall": 370.0,
-    "put_wall": 350.0,
-    "vol_trigger": 355.94,
-    "vol_trigger_ex_next_expiry": 357.58,
+    "put_wall": 360.0,
+    "vol_trigger": 356.06,
+    "vol_trigger_ex_next_expiry": 357.81,
     "max_abs_gex_strike": 350.0,
     "call_wall_any_strike": 360.0,
-    "put_wall_any_strike": 350.0,
-    "net_gex": 58920580.0,
-    "gamma_throttle": 0.16
+    "put_wall_any_strike": 360.0,
+    "net_gex": 83402561.0,
+    "gamma_throttle": 0.23
    }
   },
-  "rvol_10d": 62.86
+  "rvol_10d": 63.19
  }
 ]
