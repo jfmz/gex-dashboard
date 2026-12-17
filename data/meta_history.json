@@ -1353,54 +1353,54 @@
  },
  {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T18:09:16+00:00",
-  "spot": 708.85,
+  "generated_at": "2026-12-17T22:21:40+00:00",
+  "spot": 699.5,
   "views": {
    "all": {
-    "call_wall": 750.0,
-    "put_wall": 700.0,
-    "vol_trigger": 613.3,
+    "call_wall": 700.0,
+    "put_wall": 680.0,
+    "vol_trigger": 617.04,
     "vol_trigger_ex_next_expiry": null,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 700.0,
-    "net_gex": 1845073574.0,
-    "gamma_throttle": 2.6
+    "net_gex": 1651420390.0,
+    "gamma_throttle": 2.36
    },
    "90": {
-    "call_wall": 750.0,
-    "put_wall": 700.0,
-    "vol_trigger": 624.25,
+    "call_wall": 700.0,
+    "put_wall": 680.0,
+    "vol_trigger": 635.79,
     "vol_trigger_ex_next_expiry": null,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 700.0,
-    "net_gex": 1637546669.0,
-    "gamma_throttle": 2.31
+    "net_gex": 1453824152.0,
+    "gamma_throttle": 2.08
    },
    "30": {
-    "call_wall": 750.0,
-    "put_wall": 700.0,
-    "vol_trigger": 632.99,
-    "vol_trigger_ex_next_expiry": 603.23,
+    "call_wall": 700.0,
+    "put_wall": 680.0,
+    "vol_trigger": 648.89,
+    "vol_trigger_ex_next_expiry": 604.65,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 700.0,
-    "net_gex": 1492199417.0,
-    "gamma_throttle": 2.11
+    "net_gex": 1313233692.0,
+    "gamma_throttle": 1.88
    },
    "7": {
-    "call_wall": 715.0,
-    "put_wall": 700.0,
-    "vol_trigger": 654.29,
-    "vol_trigger_ex_next_expiry": 658.54,
+    "call_wall": 700.0,
+    "put_wall": 670.0,
+    "vol_trigger": 668.49,
+    "vol_trigger_ex_next_expiry": 658.84,
     "max_abs_gex_strike": 700.0,
     "call_wall_any_strike": 700.0,
     "put_wall_any_strike": 700.0,
-    "net_gex": 938330844.0,
-    "gamma_throttle": 1.32
+    "net_gex": 797009877.0,
+    "gamma_throttle": 1.14
    }
   },
-  "rvol_10d": 58.4
+  "rvol_10d": 56.61
  }
 ]
