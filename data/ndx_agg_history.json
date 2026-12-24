@@ -1613,52 +1613,52 @@
  },
  {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T19:19:45+00:00",
+  "generated_at": "2026-12-24T23:39:14+00:00",
   "spot": 28003.51,
   "views": {
    "all": {
     "call_wall": 28800.0,
     "put_wall": 27550.0,
-    "vol_trigger": 27630.15,
-    "vol_trigger_ex_next_expiry": 27562.12,
-    "max_abs_gex_strike": 27975.0,
+    "vol_trigger": 27560.32,
+    "vol_trigger_ex_next_expiry": 27510.59,
+    "max_abs_gex_strike": 27600.0,
     "call_wall_any_strike": 27975.0,
     "put_wall_any_strike": 27550.0,
-    "net_gex": 11368123921.0,
-    "gamma_throttle": 0.41
+    "net_gex": 5667798738.0,
+    "gamma_throttle": 0.2
    },
    "90": {
-    "call_wall": 28175.0,
+    "call_wall": 28800.0,
     "put_wall": 27550.0,
-    "vol_trigger": 27598.26,
-    "vol_trigger_ex_next_expiry": 27526.67,
-    "max_abs_gex_strike": 27975.0,
+    "vol_trigger": 27524.89,
+    "vol_trigger_ex_next_expiry": 27464.9,
+    "max_abs_gex_strike": 27600.0,
     "call_wall_any_strike": 27975.0,
     "put_wall_any_strike": 27550.0,
-    "net_gex": 11595965980.0,
-    "gamma_throttle": 0.41
+    "net_gex": 5896403243.0,
+    "gamma_throttle": 0.21
    },
    "30": {
-    "call_wall": 28175.0,
+    "call_wall": 28800.0,
     "put_wall": 27975.0,
-    "vol_trigger": 27493.49,
-    "vol_trigger_ex_next_expiry": 27413.03,
-    "max_abs_gex_strike": 27975.0,
+    "vol_trigger": 27411.35,
+    "vol_trigger_ex_next_expiry": 27327.3,
+    "max_abs_gex_strike": 27600.0,
     "call_wall_any_strike": 27975.0,
     "put_wall_any_strike": 27975.0,
-    "net_gex": 12280267854.0,
-    "gamma_throttle": 0.44
+    "net_gex": 6581478485.0,
+    "gamma_throttle": 0.24
    },
    "7": {
     "call_wall": 28175.0,
-    "put_wall": 27975.0,
-    "vol_trigger": 27727.46,
-    "vol_trigger_ex_next_expiry": 27625.04,
-    "max_abs_gex_strike": 28000.0,
+    "put_wall": 27350.0,
+    "vol_trigger": 27621.71,
+    "vol_trigger_ex_next_expiry": 27548.22,
+    "max_abs_gex_strike": 27975.0,
     "call_wall_any_strike": 27975.0,
-    "put_wall_any_strike": 27975.0,
-    "net_gex": 8429613019.0,
-    "gamma_throttle": 0.3
+    "put_wall_any_strike": 28500.0,
+    "net_gex": 2716731522.0,
+    "gamma_throttle": 0.1
    }
   },
   "rvol_10d": 32.78
