@@ -1821,54 +1821,54 @@
  },
  {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T19:59:24+00:00",
-  "spot": 338.5,
+  "generated_at": "2026-12-31T00:54:55+00:00",
+  "spot": 339.92,
   "views": {
    "all": {
     "call_wall": 350.0,
     "put_wall": 330.0,
-    "vol_trigger": 333.81,
-    "vol_trigger_ex_next_expiry": 331.75,
+    "vol_trigger": 333.58,
+    "vol_trigger_ex_next_expiry": 326.41,
     "max_abs_gex_strike": 360.0,
     "call_wall_any_strike": 350.0,
     "put_wall_any_strike": 340.0,
-    "net_gex": 312959265.0,
-    "gamma_throttle": 0.92
+    "net_gex": 535499948.0,
+    "gamma_throttle": 1.58
    },
    "90": {
     "call_wall": 350.0,
     "put_wall": 330.0,
-    "vol_trigger": 336.02,
-    "vol_trigger_ex_next_expiry": 334.32,
+    "vol_trigger": 335.74,
+    "vol_trigger_ex_next_expiry": 330.44,
     "max_abs_gex_strike": 360.0,
     "call_wall_any_strike": 350.0,
     "put_wall_any_strike": 340.0,
-    "net_gex": 156841843.0,
-    "gamma_throttle": 0.46
+    "net_gex": 374174142.0,
+    "gamma_throttle": 1.1
    },
    "30": {
     "call_wall": 350.0,
-    "put_wall": 337.5,
-    "vol_trigger": 336.36,
-    "vol_trigger_ex_next_expiry": 334.24,
+    "put_wall": 330.0,
+    "vol_trigger": 335.85,
+    "vol_trigger_ex_next_expiry": 328.65,
     "max_abs_gex_strike": 350.0,
     "call_wall_any_strike": 350.0,
     "put_wall_any_strike": 340.0,
-    "net_gex": 124405203.0,
-    "gamma_throttle": 0.37
+    "net_gex": 329707864.0,
+    "gamma_throttle": 0.97
    },
    "7": {
     "call_wall": 340.0,
-    "put_wall": 337.5,
-    "vol_trigger": 341.29,
-    "vol_trigger_ex_next_expiry": 340.11,
-    "max_abs_gex_strike": 337.5,
+    "put_wall": 335.0,
+    "vol_trigger": 341.14,
+    "vol_trigger_ex_next_expiry": 340.66,
+    "max_abs_gex_strike": 345.0,
     "call_wall_any_strike": 340.0,
     "put_wall_any_strike": 340.0,
-    "net_gex": -254955426.0,
-    "gamma_throttle": -0.75
+    "net_gex": -69606877.0,
+    "gamma_throttle": -0.2
    }
   },
-  "rvol_10d": 18.38
+  "rvol_10d": 17.36
  }
 ]
