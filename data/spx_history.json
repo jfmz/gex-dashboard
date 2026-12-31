@@ -1966,5 +1966,57 @@
    }
   },
   "rvol_10d": 18.4
+ },
+ {
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:19:16+00:00",
+  "spot": 7252.26,
+  "views": {
+   "all": {
+    "call_wall": 8000.0,
+    "put_wall": 7250.0,
+    "vol_trigger": 7354.51,
+    "vol_trigger_ex_next_expiry": 7376.31,
+    "max_abs_gex_strike": 7250.0,
+    "call_wall_any_strike": 7000.0,
+    "put_wall_any_strike": 7250.0,
+    "net_gex": -94978722337.0,
+    "gamma_throttle": -13.1
+   },
+   "90": {
+    "call_wall": 7400.0,
+    "put_wall": 7250.0,
+    "vol_trigger": 7352.45,
+    "vol_trigger_ex_next_expiry": 7374.0,
+    "max_abs_gex_strike": 7250.0,
+    "call_wall_any_strike": 7000.0,
+    "put_wall_any_strike": 7250.0,
+    "net_gex": -90197706181.0,
+    "gamma_throttle": -12.44
+   },
+   "30": {
+    "call_wall": 7400.0,
+    "put_wall": 7250.0,
+    "vol_trigger": 7341.15,
+    "vol_trigger_ex_next_expiry": 7350.84,
+    "max_abs_gex_strike": 7250.0,
+    "call_wall_any_strike": 7250.0,
+    "put_wall_any_strike": 7250.0,
+    "net_gex": -76819075685.0,
+    "gamma_throttle": -10.59
+   },
+   "7": {
+    "call_wall": 7260.0,
+    "put_wall": 7250.0,
+    "vol_trigger": 7335.84,
+    "vol_trigger_ex_next_expiry": 7339.08,
+    "max_abs_gex_strike": 7250.0,
+    "call_wall_any_strike": 7250.0,
+    "put_wall_any_strike": 7250.0,
+    "net_gex": -60469873237.0,
+    "gamma_throttle": -8.34
+   }
+  },
+  "rvol_10d": 12.79
  }
 ]
